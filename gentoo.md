@@ -1,3 +1,28 @@
+# Erro de Boot - Dracut >=111 (hostonly_cmdline)
+
+A partir da versão 111, o Dracut desativou por padrão o 'hostonly_cmdline'. 
+Ele NÃO embuti mais os parâmetros do HD (`root=`) no initramfs automaticamente.
+
+Se o sistema usar o GRUB de outra distro (ex: Void Linux) em dual-boot,
+o Gentoo vai dar Kernel Panic ao reiniciar se não for corrigido.
+
+## Como corrigir antes de gerar o initramfs:
+Forçar o comportamento antigo criando o arquivo de compatibilidade:
+
+```bash
+echo 'hostonly_cmdline="yes"' > /etc/dracut.conf.d/90-compat.conf# Erro de Boot - Dracut >=111 (hostonly_cmdline)
+
+A partir da versão 111, o Dracut desativou por padrão o 'hostonly_cmdline'. 
+Ele NÃO embuti mais os parâmetros do HD (`root=`) no initramfs automaticamente.
+
+Se o sistema usar o GRUB de outra distro (ex: Void Linux) em dual-boot,
+o Gentoo vai dar Kernel Panic ao reiniciar se não for corrigido.
+
+## Como corrigir antes de gerar o initramfs:
+Forçar o comportamento antigo criando o arquivo de compatibilidade:
+
+```bash
+echo 'hostonly_cmdline="yes"' > /etc/dracut.conf.d/90-compat.conf
 Edite o arquivo:
 
 nvim nano /usr/share/wayland-sessions/hyprland.desktop

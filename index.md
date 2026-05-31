@@ -14,7 +14,6 @@
 [windows_configs](windows_configs.md)
 [apaga](apaga) [apaga](apaga) [apaga](apaga)
 [apaga2](apaga2)
-
 [lista_de_animes](lista_de_animes.md)
 [capa_carteira](capa_carteira.md)   
 [awesome](awesome.md)  
