@@ -1,3 +1,11 @@
+RESOLVEM O CONSEAL MISERAVEL
+:TSInstall markdown
+:TSInstall markdown_inline
+
+    set textwidth=80
+    gggqG -> aplica a largura ao texto atual!
+
+
 space vim tentar  
 https://spacevim.org/  
 
